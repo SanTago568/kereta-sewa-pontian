@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami | DriveElite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-800 tracking-tighter text-blue-600 hover:text-amber-500 transition">DRIVE<span class="text-amber-500">ELITE</span></a>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="index.html" class="nav-link hover:text-amber-500 transition">Utama</a>
+                    <a href="index.html#kenderaan" class="nav-link hover:text-amber-500 transition">Kenderaan</a>
+                    <a href="index.html#servis" class="nav-link hover:text-amber-500 transition">Kelebihan</a>
+                    <a href="customers.html" class="nav-link hover:text-amber-500 transition">Pelanggan</a>
+                    <a href="contact.html" class="nav-link active text-amber-500 border-b-2 border-amber-500">Hubungi Kami</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://wa.me/60123456789" class="hidden sm:block bg-amber-500 text-white px-6 py-2 rounded-full font-bold hover:bg-amber-600 transition shadow-lg">WhatsApp</a>
+                    <div class="hamburger-menu" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Navigation -->
+            <div class="mobile-nav" id="mobileNav">
+                <a href="index.html" class="hover:text-amber-500 transition">Utama</a>
+                <a href="index.html#kenderaan" class="hover:text-amber-500 transition">Kenderaan</a>
+                <a href="index.html#servis" class="hover:text-amber-500 transition">Kelebihan</a>
+                <a href="customers.html" class="hover:text-amber-500 transition">Pelanggan</a>
+                <a href="contact.html" class="active hover:text-amber-500 transition">Hubungi Kami</a>
+                <a href="https://wa.me/60123456789" class="bg-amber-500 text-white m-2 px-4 py-2 rounded-full text-center font-bold hover:bg-amber-600 transition">WhatsApp</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header Section -->
+    <section class="relative pt-32 pb-16 lg:pt-48 lg:pb-20 overflow-hidden bg-custom-dark hero-bg text-white">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+            <h1 class="text-5xl lg:text-6xl font-800 leading-tight mb-4">
+                Hubungi Kami
+            </h1>
+            <p class="text-slate-300 text-lg max-w-2xl mx-auto">
+                Ada soalan tentang kereta sewa kami? Hubungi kami dan kami akan membantu anda dengan senang hati.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Contact Information -->
+                <div>
+                    <h2 class="text-4xl font-800 text-slate-900 mb-8">Maklumat Hubungan</h2>
+                    
+                    <div class="space-y-8">
+                        <!-- Location -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Lokasi</h3>
+                                <p class="text-slate-600">
+                                    Jalan Merdeka 123,<br>
+                                    Kuala Lumpur, 50050<br>
+                                    Malaysia
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Telefon</h3>
+                                <p class="text-slate-600">
+                                    <a href="tel:+60123456789" class="hover:text-amber-500 transition">+60 12-345 6789</a><br>
+                                    <a href="tel:+60332105678" class="hover:text-amber-500 transition">+603-3210 5678</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Email</h3>
+                                <p class="text-slate-600">
+                                    <a href="mailto:hello@driveelite.com" class="hover:text-amber-500 transition">hello@driveelite.com</a><br>
+                                    <a href="mailto:support@driveelite.com" class="hover:text-amber-500 transition">support@driveelite.com</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0">
+                                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Waktu Operasi</h3>
+                                <p class="text-slate-600">
+                                    Isnin - Jumaat: 08:00 - 18:00<br>
+                                    Sabtu: 09:00 - 17:00<br>
+                                    Ahad: 10:00 - 15:00
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="mt-12 pt-8 border-t border-slate-200">
+                        <h3 class="text-lg font-bold mb-4">Ikuti Kami</h3>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-blue-600 hover:bg-amber-500 hover:text-white transition">
+                                <i class="fab fa-facebook-f text-lg"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-pink-600 hover:bg-amber-500 hover:text-white transition">
+                                <i class="fab fa-instagram text-lg"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-gray-700 hover:bg-amber-500 hover:text-white transition">
+                                <i class="fab fa-tiktok text-lg"></i>
+                            </a>
+                            <a href="https://wa.me/60123456789" class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-green-600 hover:bg-amber-500 hover:text-white transition">
+                                <i class="fab fa-whatsapp text-lg"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200">
+                    <h2 class="text-2xl font-800 text-slate-900 mb-8">Hantar Mesej</h2>
+                    
+                    <form id="contactForm" class="space-y-6">
+                        <!-- Name -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Nama Penuh</label>
+                            <input type="text" name="name" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition" placeholder="Contoh: Ahmad Ali">
+                        </div>
+
+                        <!-- Phone -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Nombor Telefon</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition" placeholder="+60 12-345 6789">
+                        </div>
+
+                        <!-- Email -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Email</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition" placeholder="anda@contoh.com">
+                        </div>
+
+                        <!-- Home Address -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Alamat Rumah</label>
+                            <textarea name="address" rows="3" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition" placeholder="Jalan, Bandar, Negeri, Poskod"></textarea>
+                        </div>
+
+                        <!-- Location/Preference -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Lokasi Pilihan Pickup</label>
+                            <select name="location" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition" required>
+                                <option value="">-- Pilih Lokasi --</option>
+                                <option value="KL">Kuala Lumpur</option>
+                                <option value="PJ">Petaling Jaya</option>
+                                <option value="Shah Alam">Shah Alam</option>
+                                <option value="Klang">Klang</option>
+                                <option value="Cyberjaya">Cyberjaya</option>
+                                <option value="Putrajaya">Putrajaya</option>
+                                <option value="KLIA">KLIA Airport</option>
+                            </select>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">Mesej</label>
+                            <textarea name="message" rows="5" class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:outline-none focus:border-amber-500 focus:ring-2 focus:ring-amber-500/20 transition" placeholder="Beritahu kami tentang pertanyaan atau keperluan anda..."></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full bg-amber-500 text-white py-3 rounded-lg font-bold text-lg hover:bg-amber-600 transition shadow-lg">
+                            Hantar Mesej
+                        </button>
+                    </form>
+
+                    <p class="text-xs text-slate-500 mt-4 text-center">
+                        Kami akan menghubungi anda dalam masa 24 jam.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Optional) -->
+    <section class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-800 text-slate-900 mb-8 text-center">Lokasi Kami</h2>
+            <div class="w-full h-96 bg-slate-300 rounded-2xl overflow-hidden shadow-lg">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3984.7324098788944!2d101.69206!3d3.1385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1sKuala%20Lumpur!2sMalaysia!5e0!3m2!1sen!2smy!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-custom-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-slate-800 pb-12">
+            <div class="col-span-1 md:col-span-2">
+                <span class="text-3xl font-800 tracking-tighter text-blue-500 mb-6 block">DRIVE<span class="text-amber-500">ELITE</span></span>
+                <p class="text-slate-400 max-w-sm mb-6">
+                    Peneraju perkhidmatan kereta sewa dengan pilihan kenderaan yang meluas dan proses tempahan yang sangat pantas.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-amber-500 transition"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6">Pautan Pantas</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="index.html" class="hover:text-amber-500 transition">Utama</a></li>
+                    <li><a href="index.html#kenderaan" class="hover:text-amber-500 transition">Kenderaan</a></li>
+                    <li><a href="contact.html" class="hover:text-amber-500 transition">Hubungi Kami</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Terma & Syarat</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6">Hubungi Kami</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li class="flex items-start gap-3"><i class="fas fa-map-marker-alt text-amber-500 mt-1"></i> Kuala Lumpur, Malaysia</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone text-amber-500"></i> +60 12-345 6789</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-envelope text-amber-500"></i> hello@driveelite.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-slate-500 text-sm">
+            &copy; 2024 DriveElite Car Rental. Disediakan dengan ❤️ untuk keselesaan anda.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/60123456789" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition animate-bounce">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileLinks = mobileNav.querySelectorAll('a');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+        });
+        
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileNav.classList.remove('active');
+            });
+        });
+
+        // Contact form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.querySelector('input[name="name"]').value;
+            const phone = document.querySelector('input[name="phone"]').value;
+            const email = document.querySelector('input[name="email"]').value;
+            const address = document.querySelector('textarea[name="address"]').value;
+            const location = document.querySelector('select[name="location"]').value;
+            const message = document.querySelector('textarea[name="message"]').value;
+            
+            const whatsappMessage = `Halo, nama saya ${name}.%0A%0ANo Telefon: ${phone}%0AEmail: ${email}%0AAlamat: ${address}%0ALokasiPickup: ${location}%0A%0APesan:%0A${message}`;
+            
+            window.open(`https://wa.me/60123456789?text=${whatsappMessage}`, '_blank');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,191 @@
+﻿<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveElite | Perkhidmatan Kereta Sewa Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-3">
+                    <img src="img/logo-kereta-sewa.png" alt="Kereta Sewa Pontian Logo" class="h-24 w-24">
+                    <span class="text-2xl font-800 tracking-tighter text-blue-600">Kereta <span class="text-amber-500">Sewa Pontian</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="nav-link hover:text-amber-500 transition">Utama</a>
+                    <a href="#kenderaan" class="nav-link hover:text-amber-500 transition">Kenderaan</a>
+                    <a href="#servis" class="nav-link hover:text-amber-500 transition">Kelebihan</a>
+                    <a href="customers.html" class="nav-link hover:text-amber-500 transition">Pelanggan</a>
+                    <a href="contact.html" class="nav-link hover:text-amber-500 transition">Hubungi Kami</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="https://wa.me/60123456789" class="hidden sm:block bg-amber-500 text-white px-6 py-2 rounded-full font-bold hover:bg-amber-600 transition shadow-lg">Hubungi Kami</a>
+                    <div class="hamburger-menu" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+            <!-- Mobile Navigation -->
+            <div class="mobile-nav" id="mobileNav">
+                <a href="#home" class="hover:text-amber-500 transition">Utama</a>
+                <a href="#kenderaan" class="hover:text-amber-500 transition">Kenderaan</a>
+                <a href="#servis" class="hover:text-amber-500 transition">Kelebihan</a>
+                <a href="customers.html" class="hover:text-amber-500 transition">Pelanggan</a>
+                <a href="contact.html" class="hover:text-amber-500 transition">Hubungi Kami</a>
+                <a href="https://wa.me/60123456789" class="bg-amber-500 text-white m-2 px-4 py-2 rounded-full text-center font-bold hover:bg-amber-600 transition">WhatsApp</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- hero section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-custom-dark hero-bg text-white">
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center lg:text-left flex flex-col lg:flex-row items-center">
+            <div class="lg:w-1/2">
+                <h1 class="text-5xl lg:text-7xl font-800 leading-tight mb-6">
+                    Perjalanan Anda <br><span class="gradient-text">Harga terbaik</span> Murah & Premium.
+                </h1>
+                <p class="text-slate-400 text-lg mb-8 max-w-xl">
+                    Nikmati perjalanan anda dengan rangkaian kenderaan terbaru dari Perodua Axia hingga Van Hiace. Bersih, selesa, dan servis terbaik di bandar.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="#kenderaan" class="bg-amber-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition shadow-2xl">Lihat Kenderaan</a>
+                    <div class="flex items-center gap-3 text-slate-300">
+                        <div class="flex -space-x-2">
+                            <img class="w-10 h-10 rounded-full border-2 border-custom-dark" src="https://placehold.co/100x100/444/white?text=U1" alt="user">
+                            <img class="w-10 h-10 rounded-full border-2 border-custom-dark" src="https://placehold.co/100x100/555/white?text=U2" alt="user">
+                            <img class="w-10 h-10 rounded-full border-2 border-custom-dark" src="https://placehold.co/100x100/666/white?text=U3" alt="user">
+                        </div>
+                        <span class="text-sm font-medium">Dipercayai oleh 2,000+ Pelanggan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kenderaan" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-800 text-slate-900 mb-4">Pilih Kenderaan Anda</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Semua kenderaan kami diselenggara mengikut jadual untuk menjamin keselamatan dan keselesaan perjalanan anda.</p>
+                
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-3 mt-10">
+                    <button onclick="filterCars(event, 'all')" class="filter-btn active px-6 py-2 rounded-full border border-amber-500 bg-amber-500 text-white font-semibold">Semua</button>
+                    <button onclick="filterCars(event, 'hatchback')" class="filter-btn px-6 py-2 rounded-full border border-slate-200 hover:border-amber-500 transition font-semibold">Compact</button>
+                    <button onclick="filterCars(event, 'sedan')" class="filter-btn px-6 py-2 rounded-full border border-slate-200 hover:border-amber-500 transition font-semibold">Sedan</button>
+                    <button onclick="filterCars(event, 'mpv')" class="filter-btn px-6 py-2 rounded-full border border-slate-200 hover:border-amber-500 transition font-semibold">MPV & Van</button>
+                </div>
+            </div>
+
+            <!-- Car Grid -->
+            <div id="carGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Cars will be injected here by JS -->
+            </div>
+        </div>
+    </section>
+
+    <section id="servis" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="p-8 rounded-3xl bg-white shadow-sm border border-slate-100 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Kondisi Terbaik</h3>
+                    <p class="text-slate-600">Kereta sentiasa bersih, wangi, dan diservis secara berkala.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-white shadow-sm border border-slate-100 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">24/7 Sokongan</h3>
+                    <p class="text-slate-600">Kami sedia membantu anda bila-bila masa jika berlaku kecemasan.</p>
+                </div>
+                <div class="p-8 rounded-3xl bg-white shadow-sm border border-slate-100 hover:shadow-xl transition">
+                    <div class="w-16 h-16 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Harga Kompetitif</h3>
+                    <p class="text-slate-600">Kadar sewa harian, mingguan, dan bulanan yang paling berbaloi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-custom-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-slate-800 pb-12">
+            <div class="col-span-1 md:col-span-2">
+                <span class="text-3xl font-800 tracking-tighter text-blue-500 mb-6 block">DRIVE<span class="text-amber-500">ELITE</span></span>
+                <p class="text-slate-400 max-w-sm mb-6">
+                    Peneraju perkhidmatan kereta sewa dengan pilihan kenderaan yang meluas dan proses tempahan yang sangat pantas.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-amber-500 transition"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6">Pautan Pantas</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li><a href="#" class="hover:text-amber-500 transition">Kenderaan</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Cara Tempah</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Terma & Syarat</a></li>
+                    <li><a href="#" class="hover:text-amber-500 transition">Lokasi Kami</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-bold mb-6">Hubungi Kami</h4>
+                <ul class="space-y-4 text-slate-400">
+                    <li class="flex items-start gap-3"><i class="fas fa-map-marker-alt text-amber-500 mt-1"></i> Kuala Lumpur, Malaysia</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-phone text-amber-500"></i> +60 12-345 6789</li>
+                    <li class="flex items-center gap-3"><i class="fas fa-envelope text-amber-500"></i> hello@driveelite.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-slate-500 text-sm">
+            &copy; 2024 DriveElite Car Rental. Disediakan dengan â¤ï¸ untuk keselesaan anda.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/60123456789" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:scale-110 transition animate-bounce">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js" defer></script>
+    
+    <script>
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileLinks = mobileNav.querySelectorAll('a');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+        });
+        
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                mobileNav.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
